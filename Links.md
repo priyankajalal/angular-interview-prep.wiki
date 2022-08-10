@@ -6,3 +6,8 @@ https://codecraft.tv/courses/angular/custom-directives/creating-a-custom-directi
 
 # ViewChild and ViewChildren
 https://www.youtube.com/watch?v=NJFIEp2RDBM&ab_channel=NishaSingla
+
+# Promise Observable
+https://www.youtube.com/watch?v=qfKkDEudaRs&ab_channel=NishaSingla
+
+https://codecraft.tv/courses/angular/es6-typescript/promises/
