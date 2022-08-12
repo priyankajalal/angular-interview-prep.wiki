@@ -1,3 +1,5 @@
+# Cookies
+https://www.youtube.com/watch?v=GihQAC1I39Q&t=201s&ab_channel=WebDevSimplified
 # InterviewPrep
 https://www.udemy.com/course/angular-interview-questions-answers/learn/lecture/19500840#overview
 
