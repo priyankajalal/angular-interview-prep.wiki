@@ -16,3 +16,7 @@ https://www.youtube.com/watch?v=NJFIEp2RDBM&ab_channel=NishaSingla
 https://www.youtube.com/watch?v=qfKkDEudaRs&ab_channel=NishaSingla
 
 https://codecraft.tv/courses/angular/es6-typescript/promises/
+
+https://tutorialsforangular.com/2020/12/12/subject-vs-replaysubject-vs-behaviorsubject/
+
+https://jasonwatmore.com/post/2020/07/06/angular-10-communicating-between-components-with-observable-subject
